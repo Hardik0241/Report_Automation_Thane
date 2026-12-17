@@ -22,7 +22,7 @@ if creds_json:
 # ============================================================
 SALES_EMPLOYEES = [
     "Akanksha", "Ajay", "Mohit", "Shivani", "Bhagyashree", "Sahil",
-    "Shubham", "Tisha", "Vidhi", "Nayum", "Hriday",
+    "Shubham", "Tisha", "Vidhi", "Nayum",
     "Swati", "Aadarsh", "Roy", "Mohit R",
     "Rishabh", "Farzan", "Manisha", 
 ]
@@ -41,7 +41,6 @@ SALES_EMAIL_MAP = {
     "tishab.edujam@gmail.com": "Tisha",
     "vidhi.edujam@gmail.com": "Vidhi",
     "nayum.edujam@gmail.com": "Nayum",
-    "hriday.edujam@gmail.com": "Hriday",
     "swatiw.edujam@gmail.com": "Swati",
     "aadarshd.edujam@gmail.com": "Aadarsh",
     "roy.edujam@gmail.com": "Roy",
