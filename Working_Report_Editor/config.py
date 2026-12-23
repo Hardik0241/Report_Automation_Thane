@@ -24,7 +24,7 @@ SALES_EMPLOYEES = [
     "Akanksha", "Ajay", "Mohit", "Shivani", "Bhagyashree", "Sahil",
     "Shubham", "Tisha", "Vidhi", "Nayum",
     "Swati", "Aadarsh", "Roy", "Mohit R",
-    "Rishabh", "Farzan", "Manisha", 
+    "Farzan", "Manisha", 
 ]
 
 # ============================================================
@@ -45,7 +45,6 @@ SALES_EMAIL_MAP = {
     "aadarshd.edujam@gmail.com": "Aadarsh",
     "roy.edujam@gmail.com": "Roy",
     "mohitr.edujam@gmail.com": "Mohit R",
-    "rishabhb.edujam@gmail.com": "Rishabh",
     "farzanm.edujam@gmail.com": "Farzan",
     "manishap.edujam@gmail.com": "Manisha",
 }
